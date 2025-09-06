@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --primary: #002f34;
+  --secondary: #23e5db;
+  --accent: #ffce32;
+  --light: #f2f4f5;
+  --white: #ffffff;
+  --gray: #7e8b8f;
+  --dark: #3a3a3a;
+}
+
+body {
+  background-color: var(--light);
+}
+
+.App {
+  min-height: 100vh;
+}
+
+.main-content {
+  padding-top: 80px;
+  min-height: calc(100vh - 80px);
+}
